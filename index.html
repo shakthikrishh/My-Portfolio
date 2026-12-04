@@ -4,73 +4,80 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ilambarathi | Creative Portfolio</title>
+  <title>ILAMBHARATHI | Creative Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <nav>
-    <h2>ILAMBARATHI.</h2>
-    <div>
+    <div class="brand">
+      <img src="assets/profile/profile.jpg" alt="ILAMBHARATHI Profile" class="profile-pic">
+      <h2>ILAMBHARATHI.</h2>
+    </div>
+    <div class="nav-links">
       <a href="#home">Home</a>
       <a href="#about">About</a>
-      <a href="#works">Works</a>
+      <a href="#works">My Works</a>
       <a href="#contact">Contact</a>
     </div>
   </nav>
 
   <section id="home" class="hero">
     <p>WELCOME TO MY CREATIVE WORLD</p>
-    <h1>Hi, I'm <span>Ilambarathi</span></h1>
+    <h1>Hi, I'm <span>ILAMBHARATHI</span></h1>
     <h3>Video Editor | Cinematographer | Content Creator</h3>
-    <p>Creating beautiful digital experiences.</p>
+    <p>Creating stories through visuals, creativity and cinematic experiences.</p>
     <a href="#works" class="btn">Explore My Works</a>
   </section>
 
   <section id="about">
     <h1>About Me</h1>
-    <p>I'm passionate about web development,
-    video editing and creative design.</p>
+    <p>
+      I'm passionate about Video Editing, Cinematography
+      and Content Creation. I love bringing creative ideas
+      to life through visuals and storytelling.
+    </p>
   </section>
 
   <section id="works">
     <h1>My Works</h1>
     <div class="folders">
       <a href="#video">📁 Video Editing</a>
-      <a href="#shortfilm">📁 Short Films</a>
-      <a href="#photo">📁 Photo Editing</a>
-      <a href="#web">📁 Web Development</a>
+      <a href="#shortfilm">🎬 Short Films</a>
     </div>
   </section>
 
   <section id="video">
     <h1>Video Editing</h1>
-    <p>My Video Projects</p>
+    <p>Some of my video editing projects.</p>
+
+    <div class="video-grid">
+      <video controls>
+        <source src="projects/video-editing/video-editing-1.mp4" type="video/mp4">
+      </video>
+      <video controls>
+        <source src="projects/video-editing/video-editing-2.mp4" type="video/mp4">
+      </video>
+    </div>
   </section>
 
   <section id="shortfilm">
     <h1>Short Films</h1>
-    <p>My Short Film Projects</p>
-  </section>
+    <p>Explore my short film projects.</p>
 
-  <section id="photo">
-    <h1>Photo Editing</h1>
-    <p>My Photo Projects</p>
-  </section>
-
-  <section id="web">
-    <h1>Web Development</h1>
-    <p>My Website Projects</p>
-  </section>
-
-  <section id="tools">
-    <h1>Tools I Use</h1>
-    <p>HTML | CSS | JavaScript | VS Code</p>
+    <div class="video-grid">
+      <video controls>
+        <source src="projects/short-films/short-film-1.mp4" type="video/mp4">
+      </video>
+      <video controls>
+        <source src="projects/short-films/short-film-2.mp4" type="video/mp4">
+      </video>
+    </div>
   </section>
 
   <section id="services">
     <h1>My Services</h1>
-    <p>Web Development | Video Editing | Photo Editing</p>
+    <p>Video Editing | Cinematography | Content Creation</p>
   </section>
 
   <section id="ethics">
@@ -80,13 +87,11 @@
 
   <section id="contact">
     <h1>Contact Me</h1>
-    <p>Let's work together!</p>
-    <a href="mailto:yourmail@gmail.com" class="btn">Email Me</a>
+    <p>Let's create something amazing together!</p>
+    <a href="mailto:YOUR_EMAIL@gmail.com" class="btn">Email Me</a>
   </section>
 
-  <footer>
-    © 2026 Ilambarathi. All Rights Reserved.
-  </footer>
+  <footer>© 2026 ILAMBHARATHI. All Rights Reserved.</footer>
 
 </body>
 </html>
