@@ -1,0 +1,175 @@
+
+/* GENERAL SETTINGS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(15, 15, 15, 0.95);
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #222;
+}
+
+nav h2 {
+  color: #00ffab;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00ffab;
+}
+
+/* HOME SECTION */
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  background: radial-gradient(circle, #15251e, #080808 65%);
+}
+
+.hero h1 {
+  font-size: clamp(40px, 7vw, 75px);
+  margin: 20px 0;
+}
+
+.hero h3 {
+  margin: 15px 0;
+}
+
+.hero span {
+  color: #00ffab;
+}
+
+.hero p {
+  color: #aaa;
+}
+
+/* BUTTON */
+
+.btn {
+  display: inline-block;
+  background: #00ffab;
+  color: black;
+  padding: 13px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 25px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-5px);
+}
+
+/* ALL SECTIONS */
+
+section {
+  padding: 100px 8%;
+  text-align: center;
+  min-height: 300px;
+}
+
+section h1 {
+  font-size: 40px;
+  color: #00ffab;
+  margin-bottom: 25px;
+}
+
+/* PROJECT FOLDERS */
+
+.folders {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.folders a {
+  background: #151515;
+  border: 1px solid #333;
+  padding: 45px 15px;
+  border-radius: 15px;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.folders a:hover {
+  transform: translateY(-10px);
+  border-color: #00ffab;
+  box-shadow: 0 5px 25px #00ffab22;
+}
+
+/* CONTACT */
+
+#contact {
+  background: #111;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #050505;
+  color: #888;
+  border-top: 1px solid #222;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 5px;
+    font-size: 13px;
+  }
+
+  section {
+    padding: 70px 6%;
+  }
+
+  section h1 {
+    font-size: 30px;
+  }
+
+}
