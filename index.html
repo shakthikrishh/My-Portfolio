@@ -4,167 +4,223 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>ILAMBHARATHI | Creative Portfolio</title>
-
+  <meta name="description" content="Ilam Bharathi - Freelance Video Editor, Cinematographer and Content Creator.">
+  <title>Ilam Bharathi | Video Editor Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <!-- NAVIGATION -->
+<header class="navbar">
+  <a class="logo" href="index.html">ILAM BHARATHI<span>.</span></a>
   <nav>
-    <div class="brand">
-      <img
-        src="assets/profile/profile.jpg"
-        alt="ILAMBHARATHI Profile"
-        class="profile-pic"
-      >
-      <h2>ILAMBHARATHI.</h2>
-    </div>
-
-    <div class="nav-links">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#works">My Works</a>
-      <a href="#contact">Contact</a>
-    </div>
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="works.html">My Works</a>
+    <a href="index.html#services">Services</a>
+    <a href="index.html#contact">Contact</a>
   </nav>
+</header>
 
-  <!-- HOME -->
-  <section id="home" class="hero">
-    <p>WELCOME TO MY CREATIVE WORLD</p>
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">VIDEO EDITOR · VISUAL STORYTELLER</p>
+      <h1>ILAM<br><span>BHARATHI.</span></h1>
+      <h2>VIDEO EDITOR | FREELANCE VIDEO EDITOR</h2>
+      <p class="hero-subtitle">Cinematographer | Content Creator</p>
+      <p class="hero-description">
+        I turn creative ideas into engaging visual stories.
+        Crafting cinematic edits, meaningful moments and
+        unforgettable experiences — one frame at a time.
+      </p>
+      <div class="hero-buttons">
+        <a class="btn" href="works.html">Explore My Works ↗</a>
+        <a class="btn btn-outline" href="#contact">Contact Me</a>
+      </div>
+      <p class="experience-note">2.5 YEARS OF CREATIVE EXPERIENCE</p>
+    </div>
 
-    <h1>Hi, I'm <span>ILAMBHARATHI</span></h1>
-
-    <h3>
-      Video Editor | Cinematographer | Content Creator
-    </h3>
-
-    <p>
-      Creating stories through visuals, creativity
-      and cinematic experiences.
-    </p>
-
-    <a href="#works" class="btn">Explore My Works</a>
-  </section>
-
-  <!-- ABOUT ME -->
-  <section id="about">
-    <h1>About Me</h1>
-
-    <p>
-      I'm passionate about Video Editing, Cinematography
-      and Content Creation. I love bringing creative ideas
-      to life through visuals, storytelling and cinematic
-      experiences.
-    </p>
-  </section>
-
-  <!-- MY WORKS -->
-  <section id="works">
-    <h1>My Works</h1>
-
-    <div class="folders">
-      <a href="#video">📁 Video Editing</a>
-      <a href="#shortfilm">🎬 Short Films</a>
+    <div class="hero-image">
+      <img src="assets/profile/profile.jpg" alt="Ilam Bharathi">
+      <div class="image-caption">CREATIVITY IN EVERY FRAME.</div>
     </div>
   </section>
 
-  <!-- VIDEO EDITING -->
-  <section id="video">
-    <h1>Video Editing</h1>
+  <section class="section" id="about">
+    <p class="eyebrow">GET TO KNOW ME</p>
+    <h2 class="section-title">About Me<span>.</span></h2>
+    <p class="about-text">
+      I am a passionate and creative Video Editor with 2.5 years
+      of experience in video editing. I specialize in creating
+      engaging visual content, cinematic edits, Instagram Reels,
+      promotional videos, and storytelling-based edits.
+      <br><br>
+      I believe every video has a story to tell, and my goal is
+      to bring that story to life through creative editing,
+      smooth transitions, sound design, and visual storytelling.
+    </p>
 
-    <p>Explore my video editing projects.</p>
-
-    <div class="video-grid">
-
-      <video controls preload="metadata">
-        <source
-          src="projects/video-editing/video-editing-1.mp4"
-          type="video/mp4"
-        >
-        Your browser does not support video playback.
-      </video>
-
-      <video controls preload="metadata">
-        <source
-          src="projects/video-editing/video-editing-2.mp4"
-          type="video/mp4"
-        >
-        Your browser does not support video playback.
-      </video>
-
+    <div class="details-grid">
+      <div class="detail"><span>NAME</span><strong>Ilam Bharathi</strong></div>
+      <div class="detail"><span>LOCATION</span><strong>Kallakurichi, Tamil Nadu</strong></div>
+      <div class="detail"><span>EDUCATION</span><strong>B.Sc. Physician Assistant – 3rd Year</strong></div>
+      <div class="detail"><span>EXPERIENCE</span><strong>2.5 Years</strong></div>
+      <div class="detail"><span>PROFESSION</span><strong>Freelance Video Editor</strong></div>
     </div>
   </section>
 
-  <!-- SHORT FILMS -->
-  <section id="shortfilm">
-    <h1>Short Films</h1>
+  <section class="section section-soft" id="works">
+    <p class="eyebrow">SELECTED CREATIVE PROJECTS</p>
+    <h2 class="section-title">My Works<span>.</span></h2>
+    <p class="section-intro">
+      Explore my creative projects. Select a category to view
+      its dedicated portfolio page.
+    </p>
 
-    <p>Explore my short film projects.</p>
+    <div class="work-cards">
+      <a class="work-card" href="video.html">
+        <div class="work-icon">▶</div>
+        <p>01 / EDITING PROJECTS</p>
+        <h3>Video Editing</h3>
+        <span>Explore Videos ↗</span>
+      </a>
 
-    <div class="video-grid">
-
-      <video controls preload="metadata">
-        <source
-          src="projects/short-films/short-film-1.mp4"
-          type="video/mp4"
-        >
-        Your browser does not support video playback.
-      </video>
-
-      <video controls preload="metadata">
-        <source
-          src="projects/short-films/short-film-2.mp4"
-          type="video/mp4"
-        >
-        Your browser does not support video playback.
-      </video>
-
+      <a class="work-card" href="shortfilms.html">
+        <div class="work-icon">🎬</div>
+        <p>02 / FILM PROJECTS</p>
+        <h3>Short Films</h3>
+        <span>Explore Films ↗</span>
+      </a>
     </div>
   </section>
 
-  <!-- MY SERVICES -->
-  <section id="services">
-    <h1>My Services</h1>
+  <section class="section" id="software">
+    <p class="eyebrow">MY CREATIVE TOOLKIT</p>
+    <h2 class="section-title">Software Skills<span>.</span></h2>
+    <div class="skill-list">
+      <div class="skill-item"><strong>Adobe Premiere Pro</strong><span>Professional video editing</span></div>
+      <div class="skill-item"><strong>CapCut</strong><span>Creative edits and short-form content</span></div>
+    </div>
+  </section>
 
+  <section class="section section-soft" id="skills">
+    <p class="eyebrow">WHAT I DO BEST</p>
+    <h2 class="section-title">Core Skills<span>.</span></h2>
+    <div class="tags">
+      <span>Cinematic Video Editing</span>
+      <span>Instagram Reels & Shorts</span>
+      <span>YouTube Video Editing</span>
+      <span>Promotional Videos</span>
+      <span>Color Grading</span>
+      <span>Sound Design</span>
+      <span>Visual Storytelling</span>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <p class="eyebrow">HOW I CAN HELP YOU</p>
+    <h2 class="section-title">My Services<span>.</span></h2>
+
+    <div class="service-grid">
+      <article class="service">
+        <span>01</span>
+        <h3>Video Editing</h3>
+        <p>
+          Professional editing with smooth transitions,
+          clean cuts, engaging pacing, sound design and
+          polished storytelling for your content.
+        </p>
+      </article>
+      <article class="service">
+        <span>02</span>
+        <h3>Reels & Shorts</h3>
+        <p>
+          Engaging short-form videos for Instagram and
+          YouTube, designed to capture attention and
+          communicate your message effectively.
+        </p>
+      </article>
+      <article class="service">
+        <span>03</span>
+        <h3>YouTube & Promotional Videos</h3>
+        <p>
+          Creative long-form edits, brand promotions and
+          marketing videos that present your ideas with
+          clarity and visual impact.
+        </p>
+      </article>
+      <article class="service">
+        <span>04</span>
+        <h3>Cinematic Storytelling</h3>
+        <p>
+          Thoughtful visual storytelling with cinematic
+          pacing, color grading and sound to make every
+          moment more memorable.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="ethics">
+    <p class="eyebrow">MY APPROACH TO EVERY PROJECT</p>
+    <h2 class="section-title">Work Ethics<span>.</span></h2>
+    <div class="ethics-grid">
+      <article>
+        <h3>Creativity</h3>
+        <p>
+          I approach every project with fresh ideas and
+          creative thinking, aiming to make each video
+          unique, engaging and meaningful.
+        </p>
+      </article>
+      <article>
+        <h3>Quality</h3>
+        <p>
+          I focus on clean editing, smooth transitions,
+          balanced sound and careful attention to detail
+          to deliver polished visual content.
+        </p>
+      </article>
+      <article>
+        <h3>Time Management</h3>
+        <p>
+          I value deadlines, clear communication and
+          organized workflows to complete projects
+          responsibly and on schedule.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section career">
+    <p class="eyebrow">WHERE I'M HEADED</p>
+    <h2 class="section-title">Career Objective<span>.</span></h2>
     <p>
-      Video Editing |
-      Cinematography |
-      Content Creation
+      To collaborate with creative people and brands,
+      deliver high-quality video content, and continuously
+      grow as a professional video editor.
     </p>
   </section>
 
-  <!-- WORK ETHICS -->
-  <section id="ethics">
-    <h1>Work Ethics</h1>
+  <section class="section contact-section" id="contact">
+    <p class="eyebrow">LET'S WORK TOGETHER</p>
+    <h2 class="section-title">Have a project in mind?<br>Let's talk<span>.</span></h2>
+    <p>Have an idea, a story or a brand to showcase? Get in touch.</p>
 
-    <p>
-      Creativity |
-      Quality |
-      Time Management
-    </p>
+    <div class="contact-links">
+      <a href="mailto:ilamsfni25@gmail.com">✉ Email: ilamsfni25@gmail.com</a>
+      <a href="tel:+918903214540">☎ Phone: +91 8903214540</a>
+      <a href="https://www.instagram.com/filmnest_ilam/" target="_blank" rel="noopener noreferrer">◎ Instagram: @filmnest_ilam</a>
+    </div>
+    <a class="btn" href="mailto:ilamsfni25@gmail.com?subject=Portfolio%20Enquiry">Send Me an Email ↗</a>
   </section>
+</main>
 
-  <!-- CONTACT -->
-  <section id="contact">
-    <h1>Contact Me</h1>
-
-    <p>Let's create something amazing together!</p>
-
-    <a
-      href="mailto:YOUR_EMAIL@gmail.com"
-      class="btn"
-    >
-      Email Me
-    </a>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    © 2026 ILAMBHARATHI. All Rights Reserved.
-  </footer>
+<footer>
+  <a class="logo" href="index.html">ILAM BHARATHI<span>.</span></a>
+  <p>© 2026 Ilam Bharathi. All Rights Reserved.</p>
+  <p>Made with creativity and passion.</p>
+</footer>
 
 </body>
 </html>
